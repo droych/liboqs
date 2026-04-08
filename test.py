@@ -494,8 +494,6 @@ def run_all_tests():
     print("=" * 70)
 
 if __name__ == "__main__":
-    # You can either run the demo (original code) or the tests.
-    # To run tests, comment out the demo block and uncomment the line below:
     run_all_tests()
     
-    # If you want both, just call run_all_tests() after the demo.
+   
